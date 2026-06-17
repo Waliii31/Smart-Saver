@@ -1,0 +1,50 @@
+# ========================
+#  Compiled Java classes
+# ========================
+*.class
+*.jar
+*.war
+*.ear
+
+# ========================
+#  Tomcat (bundled server)
+# ========================
+apache-tomcat-9.0.117/
+apache-tomcat-9.0.117-windows-x64.zip
+SmartSaver/apache-tomcat-9.0.117/
+
+# ========================
+#  Compiled output in WEB-INF
+# ========================
+web/WEB-INF/classes/
+
+# ========================
+#  IDE & Editor files
+# ========================
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+.project
+.classpath
+.settings/
+*.swp
+*.swo
+*~
+
+# ========================
+#  OS-generated files
+# ========================
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# ========================
+#  Logs & temp files
+# ========================
+*.log
+logs/
+temp/
+tmp/
