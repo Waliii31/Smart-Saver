@@ -1,0 +1,150 @@
+17-Jun-2026 09:40:52.920 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/9.0.117
+17-Jun-2026 09:40:52.924 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Mar 30 2026 18:21:16 UTC
+17-Jun-2026 09:40:52.924 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 9.0.117.0
+17-Jun-2026 09:40:52.925 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+17-Jun-2026 09:40:52.925 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+17-Jun-2026 09:40:52.925 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+17-Jun-2026 09:40:52.925 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Java\jdk-25.0.2
+17-Jun-2026 09:40:52.925 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           25.0.2+10-LTS-69
+17-Jun-2026 09:40:52.926 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+17-Jun-2026 09:40:52.926 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         C:\Users\DELL\Desktop\SmartSaver\apache-tomcat-9.0.117
+17-Jun-2026 09:40:52.926 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Users\DELL\Desktop\SmartSaver\apache-tomcat-9.0.117
+17-Jun-2026 09:40:52.944 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+17-Jun-2026 09:40:52.945 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.invoke=ALL-UNNAMED
+17-Jun-2026 09:40:52.945 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+17-Jun-2026 09:40:52.945 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+17-Jun-2026 09:40:52.946 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+17-Jun-2026 09:40:52.946 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+17-Jun-2026 09:40:52.946 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+17-Jun-2026 09:40:52.946 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=C:\Users\DELL\Desktop\SmartSaver\apache-tomcat-9.0.117\conf\logging.properties
+17-Jun-2026 09:40:52.947 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+17-Jun-2026 09:40:52.947 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+17-Jun-2026 09:40:52.947 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+17-Jun-2026 09:40:52.947 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+17-Jun-2026 09:40:52.947 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dignore.endorsed.dirs=
+17-Jun-2026 09:40:52.947 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=C:\Users\DELL\Desktop\SmartSaver\apache-tomcat-9.0.117
+17-Jun-2026 09:40:52.948 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Users\DELL\Desktop\SmartSaver\apache-tomcat-9.0.117
+17-Jun-2026 09:40:52.948 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=C:\Users\DELL\Desktop\SmartSaver\apache-tomcat-9.0.117\temp
+17-Jun-2026 09:40:52.960 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent Loaded Apache Tomcat Native library [1.3.7] using APR version [1.7.6].
+17-Jun-2026 09:40:52.960 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR capabilities: IPv6 [true], sendfile [true], accept filters [false], random [true], UDS [true].
+17-Jun-2026 09:40:52.960 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR/OpenSSL configuration: useAprConnector [false], useOpenSSL [true]
+17-Jun-2026 09:40:52.987 INFO [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSL successfully initialized [OpenSSL 3.0.19 27 Jan 2026]
+17-Jun-2026 09:40:53.373 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+17-Jun-2026 09:40:53.404 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [949] milliseconds
+17-Jun-2026 09:40:53.462 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+17-Jun-2026 09:40:53.462 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/9.0.117]
+17-Jun-2026 09:40:53.475 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\DELL\Desktop\SmartSaver\apache-tomcat-9.0.117\webapps\docs]
+17-Jun-2026 09:40:53.912 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\DELL\Desktop\SmartSaver\apache-tomcat-9.0.117\webapps\docs] has finished in [434] ms
+17-Jun-2026 09:40:53.913 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\DELL\Desktop\SmartSaver\apache-tomcat-9.0.117\webapps\examples]
+17-Jun-2026 09:40:54.580 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\DELL\Desktop\SmartSaver\apache-tomcat-9.0.117\webapps\examples] has finished in [668] ms
+17-Jun-2026 09:40:54.580 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\DELL\Desktop\SmartSaver\apache-tomcat-9.0.117\webapps\host-manager]
+17-Jun-2026 09:40:54.633 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\DELL\Desktop\SmartSaver\apache-tomcat-9.0.117\webapps\host-manager] has finished in [52] ms
+17-Jun-2026 09:40:54.633 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\DELL\Desktop\SmartSaver\apache-tomcat-9.0.117\webapps\manager]
+17-Jun-2026 09:40:54.685 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\DELL\Desktop\SmartSaver\apache-tomcat-9.0.117\webapps\manager] has finished in [52] ms
+17-Jun-2026 09:40:54.685 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\DELL\Desktop\SmartSaver\apache-tomcat-9.0.117\webapps\ROOT]
+17-Jun-2026 09:40:54.723 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\DELL\Desktop\SmartSaver\apache-tomcat-9.0.117\webapps\ROOT] has finished in [38] ms
+17-Jun-2026 09:40:54.723 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\DELL\Desktop\SmartSaver\apache-tomcat-9.0.117\webapps\SmartSaver]
+17-Jun-2026 09:40:54.812 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\DELL\Desktop\SmartSaver\apache-tomcat-9.0.117\webapps\SmartSaver] has finished in [89] ms
+17-Jun-2026 09:40:54.816 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+17-Jun-2026 09:40:54.843 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [1436] milliseconds
+17-Jun-2026 09:50:14.071 SEVERE [main] org.apache.catalina.startup.Catalina.stopServer Could not contact [localhost:8005] (base port [8005] and offset [0]). Tomcat may not be running.
+17-Jun-2026 10:55:07.769 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/9.0.117
+17-Jun-2026 10:55:07.771 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Mar 30 2026 18:21:16 UTC
+17-Jun-2026 10:55:07.772 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 9.0.117.0
+17-Jun-2026 10:55:07.772 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+17-Jun-2026 10:55:07.772 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+17-Jun-2026 10:55:07.772 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+17-Jun-2026 10:55:07.772 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Java\jdk-25.0.2
+17-Jun-2026 10:55:07.773 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           25.0.2+10-LTS-69
+17-Jun-2026 10:55:07.773 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+17-Jun-2026 10:55:07.773 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         C:\Users\DELL\Desktop\SmartSaver\apache-tomcat-9.0.117
+17-Jun-2026 10:55:07.773 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Users\DELL\Desktop\SmartSaver\apache-tomcat-9.0.117
+17-Jun-2026 10:55:07.783 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+17-Jun-2026 10:55:07.783 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.invoke=ALL-UNNAMED
+17-Jun-2026 10:55:07.783 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+17-Jun-2026 10:55:07.783 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+17-Jun-2026 10:55:07.783 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+17-Jun-2026 10:55:07.784 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+17-Jun-2026 10:55:07.784 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+17-Jun-2026 10:55:07.784 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=C:\Users\DELL\Desktop\SmartSaver\apache-tomcat-9.0.117\conf\logging.properties
+17-Jun-2026 10:55:07.784 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+17-Jun-2026 10:55:07.784 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+17-Jun-2026 10:55:07.784 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+17-Jun-2026 10:55:07.784 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+17-Jun-2026 10:55:07.785 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dignore.endorsed.dirs=
+17-Jun-2026 10:55:07.785 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=C:\Users\DELL\Desktop\SmartSaver\apache-tomcat-9.0.117
+17-Jun-2026 10:55:07.785 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Users\DELL\Desktop\SmartSaver\apache-tomcat-9.0.117
+17-Jun-2026 10:55:07.785 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=C:\Users\DELL\Desktop\SmartSaver\apache-tomcat-9.0.117\temp
+17-Jun-2026 10:55:07.797 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent Loaded Apache Tomcat Native library [1.3.7] using APR version [1.7.6].
+17-Jun-2026 10:55:07.797 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR capabilities: IPv6 [true], sendfile [true], accept filters [false], random [true], UDS [true].
+17-Jun-2026 10:55:07.797 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR/OpenSSL configuration: useAprConnector [false], useOpenSSL [true]
+17-Jun-2026 10:55:07.828 INFO [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSL successfully initialized [OpenSSL 3.0.19 27 Jan 2026]
+17-Jun-2026 10:55:08.208 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+17-Jun-2026 10:55:08.235 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [667] milliseconds
+17-Jun-2026 10:55:08.290 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+17-Jun-2026 10:55:08.290 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/9.0.117]
+17-Jun-2026 10:55:08.305 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\DELL\Desktop\SmartSaver\apache-tomcat-9.0.117\webapps\docs]
+17-Jun-2026 10:55:08.669 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\DELL\Desktop\SmartSaver\apache-tomcat-9.0.117\webapps\docs] has finished in [361] ms
+17-Jun-2026 10:55:08.670 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\DELL\Desktop\SmartSaver\apache-tomcat-9.0.117\webapps\examples]
+17-Jun-2026 10:55:09.331 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\DELL\Desktop\SmartSaver\apache-tomcat-9.0.117\webapps\examples] has finished in [661] ms
+17-Jun-2026 10:55:09.332 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\DELL\Desktop\SmartSaver\apache-tomcat-9.0.117\webapps\host-manager]
+17-Jun-2026 10:55:09.391 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\DELL\Desktop\SmartSaver\apache-tomcat-9.0.117\webapps\host-manager] has finished in [59] ms
+17-Jun-2026 10:55:09.392 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\DELL\Desktop\SmartSaver\apache-tomcat-9.0.117\webapps\manager]
+17-Jun-2026 10:55:09.451 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\DELL\Desktop\SmartSaver\apache-tomcat-9.0.117\webapps\manager] has finished in [59] ms
+17-Jun-2026 10:55:09.451 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\DELL\Desktop\SmartSaver\apache-tomcat-9.0.117\webapps\ROOT]
+17-Jun-2026 10:55:09.490 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\DELL\Desktop\SmartSaver\apache-tomcat-9.0.117\webapps\ROOT] has finished in [39] ms
+17-Jun-2026 10:55:09.491 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\DELL\Desktop\SmartSaver\apache-tomcat-9.0.117\webapps\SmartSaver]
+17-Jun-2026 10:55:09.576 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\DELL\Desktop\SmartSaver\apache-tomcat-9.0.117\webapps\SmartSaver] has finished in [85] ms
+17-Jun-2026 10:55:09.580 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+17-Jun-2026 10:55:09.610 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [1372] milliseconds
+17-Jun-2026 17:55:18.379 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/9.0.117
+17-Jun-2026 17:55:18.384 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Mar 30 2026 18:21:16 UTC
+17-Jun-2026 17:55:18.385 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 9.0.117.0
+17-Jun-2026 17:55:18.385 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+17-Jun-2026 17:55:18.385 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+17-Jun-2026 17:55:18.386 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+17-Jun-2026 17:55:18.386 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Java\jdk-25.0.2
+17-Jun-2026 17:55:18.386 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           25.0.2+10-LTS-69
+17-Jun-2026 17:55:18.387 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+17-Jun-2026 17:55:18.387 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         E:\Downloads\SmartSaver (1)\apache-tomcat-9.0.117
+17-Jun-2026 17:55:18.387 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         E:\Downloads\SmartSaver (1)\apache-tomcat-9.0.117
+17-Jun-2026 17:55:18.418 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+17-Jun-2026 17:55:18.418 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.invoke=ALL-UNNAMED
+17-Jun-2026 17:55:18.418 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+17-Jun-2026 17:55:18.418 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+17-Jun-2026 17:55:18.418 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+17-Jun-2026 17:55:18.418 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+17-Jun-2026 17:55:18.419 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+17-Jun-2026 17:55:18.419 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=e:\Downloads\SmartSaver (1)\apache-tomcat-9.0.117\conf\logging.properties
+17-Jun-2026 17:55:18.419 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+17-Jun-2026 17:55:18.419 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+17-Jun-2026 17:55:18.419 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+17-Jun-2026 17:55:18.419 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+17-Jun-2026 17:55:18.420 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dignore.endorsed.dirs=
+17-Jun-2026 17:55:18.420 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=e:\Downloads\SmartSaver (1)\apache-tomcat-9.0.117
+17-Jun-2026 17:55:18.420 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=e:\Downloads\SmartSaver (1)\apache-tomcat-9.0.117
+17-Jun-2026 17:55:18.420 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=e:\Downloads\SmartSaver (1)\apache-tomcat-9.0.117\temp
+17-Jun-2026 17:55:18.517 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent Loaded Apache Tomcat Native library [1.3.7] using APR version [1.7.6].
+17-Jun-2026 17:55:18.517 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR capabilities: IPv6 [true], sendfile [true], accept filters [false], random [true], UDS [true].
+17-Jun-2026 17:55:18.518 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR/OpenSSL configuration: useAprConnector [false], useOpenSSL [true]
+17-Jun-2026 17:55:18.584 INFO [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSL successfully initialized [OpenSSL 3.0.19 27 Jan 2026]
+17-Jun-2026 17:55:19.096 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+17-Jun-2026 17:55:19.156 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [1124] milliseconds
+17-Jun-2026 17:55:19.270 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+17-Jun-2026 17:55:19.270 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/9.0.117]
+17-Jun-2026 17:55:19.290 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [E:\Downloads\SmartSaver (1)\apache-tomcat-9.0.117\webapps\docs]
+17-Jun-2026 17:55:19.928 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [E:\Downloads\SmartSaver (1)\apache-tomcat-9.0.117\webapps\docs] has finished in [632] ms
+17-Jun-2026 17:55:19.930 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [E:\Downloads\SmartSaver (1)\apache-tomcat-9.0.117\webapps\examples]
+17-Jun-2026 17:55:21.879 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [E:\Downloads\SmartSaver (1)\apache-tomcat-9.0.117\webapps\examples] has finished in [1,949] ms
+17-Jun-2026 17:55:21.880 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [E:\Downloads\SmartSaver (1)\apache-tomcat-9.0.117\webapps\host-manager]
+17-Jun-2026 17:55:21.936 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [E:\Downloads\SmartSaver (1)\apache-tomcat-9.0.117\webapps\host-manager] has finished in [56] ms
+17-Jun-2026 17:55:21.937 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [E:\Downloads\SmartSaver (1)\apache-tomcat-9.0.117\webapps\manager]
+17-Jun-2026 17:55:22.001 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [E:\Downloads\SmartSaver (1)\apache-tomcat-9.0.117\webapps\manager] has finished in [64] ms
+17-Jun-2026 17:55:22.002 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [E:\Downloads\SmartSaver (1)\apache-tomcat-9.0.117\webapps\ROOT]
+17-Jun-2026 17:55:22.048 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [E:\Downloads\SmartSaver (1)\apache-tomcat-9.0.117\webapps\ROOT] has finished in [46] ms
+17-Jun-2026 17:55:22.049 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [E:\Downloads\SmartSaver (1)\apache-tomcat-9.0.117\webapps\SmartSaver]
+17-Jun-2026 17:55:22.188 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [E:\Downloads\SmartSaver (1)\apache-tomcat-9.0.117\webapps\SmartSaver] has finished in [138] ms
+17-Jun-2026 17:55:22.193 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+17-Jun-2026 17:55:22.240 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [3079] milliseconds
+17-Jun-2026 18:05:15.769 INFO [http-nio-8080-exec-1] org.apache.tomcat.util.http.parser.Cookie.logInvalidHeader A cookie header was received [g_state={"i_l":0,"i_ll":1779106564457,"i_b":"04tF6VbM9xk0k+cN14jOvhBILujZuevRv8rYIzbBy38","i_e":{"enable_itp_optimization":0},"i_et":1779023202534};] that contained an invalid cookie. That cookie will be ignored.
+ Note: further occurrences of this error will be logged at DEBUG level.

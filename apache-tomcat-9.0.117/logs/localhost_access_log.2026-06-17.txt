@@ -1,0 +1,9 @@
+0:0:0:0:0:0:0:1 - - [17/Jun/2026:09:47:20 +0500] "GET /SmartSaver/ HTTP/1.1" 200 6633
+0:0:0:0:0:0:0:1 - - [17/Jun/2026:09:47:20 +0500] "GET /SmartSaver/css/style.css HTTP/1.1" 200 9479
+0:0:0:0:0:0:0:1 - - [17/Jun/2026:09:47:41 +0500] "GET /favicon.ico HTTP/1.1" 200 21630
+0:0:0:0:0:0:0:1 - - [17/Jun/2026:09:49:49 +0500] "GET /SmartSaver/plans.jsp HTTP/1.1" 200 3581
+0:0:0:0:0:0:0:1 - - [17/Jun/2026:09:49:53 +0500] "GET /SmartSaver/tips.jsp HTTP/1.1" 200 3520
+0:0:0:0:0:0:0:1 - - [17/Jun/2026:10:59:20 +0500] "GET /SmartSaver/ HTTP/1.1" 200 6633
+0:0:0:0:0:0:0:1 - - [17/Jun/2026:10:59:20 +0500] "GET /SmartSaver/css/style.css HTTP/1.1" 304 -
+0:0:0:0:0:0:0:1 - - [17/Jun/2026:10:59:21 +0500] "GET /favicon.ico HTTP/1.1" 304 -
+0:0:0:0:0:0:0:1 - - [17/Jun/2026:10:59:52 +0500] "POST /SmartSaver/calculate HTTP/1.1" 200 5178
